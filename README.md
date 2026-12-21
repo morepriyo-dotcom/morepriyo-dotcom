@@ -2,32 +2,57 @@
 
 <img src="./assets/profile-banner.svg" alt="More Priyo — software for people, not just screens" width="100%" />
 
-### I build software that turns everyday friction into something useful.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;pause=1200&amp;color=42E0C1&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=Building+useful+software+for+people;Exploring+practical+AI;Making+civic+and+community+tools" alt="Building useful software for people, exploring practical AI, making civic and community tools" />
 
-Computer Science & Data Science student at **CVR College of Engineering**. I’m drawn to the human side of software: clear workflows, thoughtful details, and tools that make a real-world task a little easier.
+**Computer Science & Data Science student at CVR College of Engineering**
 
-[**Visit my portfolio →**](https://more-priyo-portfolio.vercel.app) · [Explore all projects](https://github.com/morepriyo-dotcom?tab=repositories)
+[Portfolio](https://more-priyo-portfolio.vercel.app) · [Projects](https://github.com/morepriyo-dotcom?tab=repositories)
 
 </div>
 
 ---
 
-## Selected work
+## What I’m about
 
-| Project | The problem it takes on |
-| --- | --- |
-| [**JanSetu AI**](https://github.com/morepriyo-dotcom/JanSetu-AI) · [Live demo](https://jansetu-gray.vercel.app/) | Makes civic issue reporting a clearer connection between citizens and government. |
-| [**Back2U**](https://github.com/morepriyo-dotcom/Back2U) · [Live demo](https://back2-u-eta.vercel.app/) | Helps lost belongings find their way home with multimodal matching and privacy-aware claims. |
-| [**SkillBridge**](https://github.com/morepriyo-dotcom/skillbridge-sih) · [Live demo](https://skillbridge-sih-rho.vercel.app/) | Brings students and industry opportunities closer together. |
+I learn by building from real needs: making civic reporting clearer, helping lost belongings find their way home, and bringing students closer to opportunities. I care about simple workflows and technology that is useful beyond the demo.
 
-## How I like to build
+## Selected projects
 
-**Start with people → make the workflow clear → build the useful thing.**
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/morepriyo-dotcom/JanSetu-AI">JanSetu AI</a></h3>
+      <p>A civic issue-reporting platform connecting citizens and government.</p>
+      <a href="https://jansetu-gray.vercel.app/">View live demo →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/morepriyo-dotcom/Back2U">Back2U</a></h3>
+      <p>A lost-and-found platform with multimodal matching and privacy-aware claims.</p>
+      <a href="https://back2-u-eta.vercel.app/">View live demo →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/morepriyo-dotcom/skillbridge-sih">SkillBridge</a></h3>
+      <p>A platform bringing students and industry opportunities closer together.</p>
+      <a href="https://skillbridge-sih-rho.vercel.app/">View live demo →</a>
+    </td>
+  </tr>
+</table>
 
-My usual toolkit includes **TypeScript, React, Next.js, and Python**. I’m especially interested in civic technology, practical AI, and community-focused products.
+## Tools I use
 
 <div align="center">
 
-*If you’re working on something that could make everyday life a bit easier, [say hello through my portfolio](https://more-priyo-portfolio.vercel.app).*
+<img src="https://skillicons.dev/icons?i=typescript,react,nextjs,python&amp;theme=dark" alt="TypeScript, React, Next.js, and Python" />
+
+</div>
+
+## Find me
+
+- 🌐 [Portfolio](https://more-priyo-portfolio.vercel.app)
+- 🧭 [Browse all my repositories](https://github.com/morepriyo-dotcom?tab=repositories)
+
+<div align="center">
+
+*Real problems first. Useful software next.*
 
 </div>
