@@ -1,40 +1,33 @@
 <div align="center">
 
-# Hey, I'm More Priyo 👋
+<img src="./assets/profile-banner.svg" alt="More Priyo — software for people, not just screens" width="100%" />
 
-### Computer Science & Data Science student · Builder of useful digital products
+### I build software that turns everyday friction into something useful.
 
-I enjoy turning real-world problems into thoughtful software — from civic technology to community platforms.
+Computer Science & Data Science student at **CVR College of Engineering**. I’m drawn to the human side of software: clear workflows, thoughtful details, and tools that make a real-world task a little easier.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20site-0A7EA4?style=for-the-badge)](https://more-priyo-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/morepriyo-dotcom?tab=repositories)
+[**Visit my portfolio →**](https://more-priyo-portfolio.vercel.app) · [Explore all projects](https://github.com/morepriyo-dotcom?tab=repositories)
 
 </div>
 
 ---
 
-## A little about me
+## Selected work
 
-- 🎓 Studying Computer Science and Engineering (Data Science) at **CVR College of Engineering**
-- 🛠️ Building web apps and experimenting with AI-powered, people-first solutions
-- 🌱 Working with **TypeScript, React, Next.js, and Python**
-- 🤝 Interested in projects that make everyday services more accessible and useful
-
-## Featured projects
-
-| Project | What it does |
+| Project | The problem it takes on |
 | --- | --- |
-| [**JanSetu AI**](https://github.com/morepriyo-dotcom/JanSetu-AI) | A civic issue-reporting platform connecting citizens and government. [Live demo](https://jansetu-gray.vercel.app/) |
-| [**Back2U**](https://github.com/morepriyo-dotcom/Back2U) | A lost-and-found platform for helping people reunite with their belongings. [Live demo](https://back2-u-eta.vercel.app/) |
-| [**SkillBridge**](https://github.com/morepriyo-dotcom/skillbridge-sih) | A platform connecting students with industry opportunities. [Live demo](https://skillbridge-sih-rho.vercel.app/) |
+| [**JanSetu AI**](https://github.com/morepriyo-dotcom/JanSetu-AI) · [Live demo](https://jansetu-gray.vercel.app/) | Makes civic issue reporting a clearer connection between citizens and government. |
+| [**Back2U**](https://github.com/morepriyo-dotcom/Back2U) · [Live demo](https://back2-u-eta.vercel.app/) | Helps lost belongings find their way home with multimodal matching and privacy-aware claims. |
+| [**SkillBridge**](https://github.com/morepriyo-dotcom/skillbridge-sih) · [Live demo](https://skillbridge-sih-rho.vercel.app/) | Brings students and industry opportunities closer together. |
 
-## Find me online
+## How I like to build
 
-- 🌐 [Portfolio](https://more-priyo-portfolio.vercel.app)
-- 💻 [All repositories](https://github.com/morepriyo-dotcom?tab=repositories)
+**Start with people → make the workflow clear → build the useful thing.**
+
+My usual toolkit includes **TypeScript, React, Next.js, and Python**. I’m especially interested in civic technology, practical AI, and community-focused products.
 
 <div align="center">
 
-*Thanks for stopping by — feel free to explore my projects!*
+*If you’re working on something that could make everyday life a bit easier, [say hello through my portfolio](https://more-priyo-portfolio.vercel.app).*
 
 </div>
