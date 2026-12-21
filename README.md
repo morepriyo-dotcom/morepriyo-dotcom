@@ -6,7 +6,7 @@
 
 I enjoy turning real-world problems into thoughtful software — from civic technology to community platforms.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20site-0A7EA4?style=for-the-badge)](https://github.com/morepriyo-dotcom/more-priyo-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20site-0A7EA4?style=for-the-badge)](https://more-priyo-portfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/morepriyo-dotcom?tab=repositories)
 
 </div>
@@ -30,7 +30,7 @@ I enjoy turning real-world problems into thoughtful software — from civic tech
 
 ## Find me online
 
-- 🌐 [Portfolio](https://github.com/morepriyo-dotcom/more-priyo-portfolio)
+- 🌐 [Portfolio](https://more-priyo-portfolio.vercel.app)
 - 💻 [All repositories](https://github.com/morepriyo-dotcom?tab=repositories)
 
 <div align="center">
